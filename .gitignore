@@ -1,0 +1,14 @@
+# Track only the files intended for the standalone release.
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/replay.py
+!/test_core.py
+!/latentstore/
+/latentstore/*
+!/latentstore/__init__.py
+!/latentstore/cache.py
+!/latentstore/routing.py
+!/latentstore/simulation.py
+!/latentstore/tuning.py
